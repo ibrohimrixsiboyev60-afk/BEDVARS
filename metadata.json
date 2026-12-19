@@ -1,0 +1,6 @@
+{
+  "name": "BEDWARS 3D",
+  "description": "Full 3D online multiplayer BedWars voxel game with floating sky islands, four teams, bed protection, resource generators, item shop, real-time combat, and persistent player profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
